@@ -32,6 +32,32 @@ L'URL reflète la slide (`index.html#/9`) : rechargeable, bookmarkable.
 
 Fichier → Imprimer (`Ctrl/Cmd+P`) : une slide par page, 16:9 (`@page 13.333in 7.5in`).
 
+## Animations
+
+Chaque slide s'ouvre en cascade (éléments qui montent les uns après les autres,
+stickers en « pop » avec rotation conservée) ; le titre de la slide 1 tombe lettre
+par lettre. Respecte `prefers-reduced-motion` (animations désactivées).
+
+## Vidéos (clic = play/pause)
+
+n'importe quelle slide peut embarquer une vidéo. Coller ce bloc dans une slide :
+
+```html
+<div class="vid-wrap sticker tilt-l" style="width:880px">
+  <video class="vid" muted loop playsinline preload="metadata" poster="assets/aperçu.jpg">
+    <source src="assets/ma-video.webm" type="video/webm">
+    <source src="assets/ma-video.mp4" type="video/mp4">
+  </video>
+  <span class="vid-badge"></span>
+  <span class="vid-hint mono">vidéo — clic : play / pause</span>
+</div>
+```
+
+- clic sur la vidéo : play/pause (badge triangle + étiquette tant que la vidéo est en pause)
+- quitter la slide : la vidéo est automatiquement mise en pause
+- `muted loop playsinline` : lecture en boucle, plein écran sur mobile ; retirer
+  `muted`/`loop` si besoin de son ou d'une lecture unique
+
 ## Style
 
 Édition imprimée / brutaliste doux, pensée pour la projection (fond clair) :

@@ -77,6 +77,49 @@ html, body {
   z-index: 2;
 }
 
+/* ---------- animations d'entrée ---------- */
+
+@keyframes rise {
+  from { opacity: 0; transform: translateY(36px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes pop {
+  from { opacity: 0; transform: translateY(30px) rotate(var(--rot, 0deg)) scale(0.82); }
+  to   { opacity: 1; transform: translateY(0) rotate(var(--rot, 0deg)) scale(1); }
+}
+@keyframes chIn {
+  from { opacity: 0; transform: translateY(110px) rotate(7deg) scale(0.9); }
+  to   { opacity: 1; transform: translateY(0) rotate(0deg) scale(1); }
+}
+
+/* apparition en cascade de chaque enfant direct de la slide active */
+.slide.active > *:not(.notes):not(.marquee) {
+  animation: rise 0.55s cubic-bezier(0.2, 0.75, 0.2, 1) both;
+}
+.slide.active > .sticker { animation: pop 0.65s cubic-bezier(0.2, 0.9, 0.3, 1.25) both; }
+.slide.active > *:nth-child(1) { animation-delay: 0.05s; }
+.slide.active > *:nth-child(2) { animation-delay: 0.13s; }
+.slide.active > *:nth-child(3) { animation-delay: 0.21s; }
+.slide.active > *:nth-child(4) { animation-delay: 0.29s; }
+.slide.active > *:nth-child(5) { animation-delay: 0.37s; }
+.slide.active > *:nth-child(6) { animation-delay: 0.45s; }
+.slide.active > *:nth-child(7) { animation-delay: 0.53s; }
+.slide.active > *:nth-child(8) { animation-delay: 0.61s; }
+.slide.active > *:nth-child(9) { animation-delay: 0.69s; }
+.slide.active > *:nth-child(10) { animation-delay: 0.77s; }
+.slide.active > *:nth-child(n+11) { animation-delay: 0.85s; }
+
+/* titre de la slide 1 : lettres qui tombent une à une */
+.split .ch { display: inline-block; }
+.slide.active .split .ch {
+  animation: chIn 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  animation-delay: calc(0.25s + var(--i) * 0.05s);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+
 /* ---------- typographie ---------- */
 
 .kicker {
@@ -119,6 +162,7 @@ html, body {
   box-shadow: 12px 12px 0 var(--ink);
   padding: 14px;
   max-width: 100%;
+  transform: rotate(var(--rot, 0deg));
 }
 .sticker img { display: block; max-width: 100%; height: auto; }
 .sticker figcaption {
@@ -128,8 +172,8 @@ html, body {
   padding-top: 10px;
   color: var(--ink);
 }
-.tilt-l { transform: rotate(-2.2deg); }
-.tilt-r { transform: rotate(1.8deg); }
+.tilt-l { --rot: -2.2deg; }
+.tilt-r { --rot: 1.8deg; }
 
 .marquee {
   position: absolute; left: 0; right: 0; bottom: 0;
@@ -356,6 +400,36 @@ html, body {
 
 /* notes embarquées (cachées à l'écran) */
 .notes { display: none; }
+
+/* ---------- vidéos : clic = play/pause ---------- */
+
+.vid-wrap { position: relative; display: inline-block; overflow: hidden; }
+.vid-wrap video.vid {
+  display: block; width: 100%; height: auto;
+  cursor: pointer; background: #000;
+}
+.vid-badge {
+  position: absolute; inset: 0;
+  display: flex; align-items: center; justify-content: center;
+  pointer-events: none;
+}
+.vid-badge::before {
+  content: "";
+  width: 0; height: 0;
+  border-left: 44px solid rgba(245, 239, 227, 0.92);
+  border-top: 28px solid transparent;
+  border-bottom: 28px solid transparent;
+  margin-left: 10px;
+  filter: drop-shadow(4px 4px 0 rgba(23, 21, 15, 0.9));
+}
+.vid-wrap.is-playing .vid-badge { display: none; }
+.vid-hint {
+  position: absolute; left: 12px; bottom: 10px;
+  font-size: 18px; letter-spacing: 0.12em; text-transform: uppercase;
+  color: var(--paper); background: rgba(23, 21, 15, 0.75);
+  padding: 4px 10px; pointer-events: none;
+}
+.vid-wrap.is-playing .vid-hint { display: none; }
 
 /* ---------- vue d'ensemble ---------- */
 
