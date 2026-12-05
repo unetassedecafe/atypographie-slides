@@ -1,4 +1,4 @@
-/* Atypographie — moteur du deck : clavier, souris, vue d'ensemble, notes, scale du stage. */
+/* Atypographie : moteur du deck : clavier, souris, vue d'ensemble, notes, scale du stage. */
 (function () {
   "use strict";
 
@@ -37,7 +37,7 @@
     if (pushHash !== false) {
       try { history.replaceState(null, "", "#/" + (current + 1)); } catch (e) {}
     }
-    document.title = "Atypographie — " + slides[current].getAttribute("data-title") + " (" + (current + 1) + "/" + slides.length + ")";
+    document.title = "Atypographie : " + slides[current].getAttribute("data-title") + " (" + (current + 1) + "/" + slides.length + ")";
   }
 
   function next() { go(current + 1); }

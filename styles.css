@@ -1,5 +1,5 @@
 /* ============================================================
-   ATYPOGRAPHIE — deck autonome
+   ATYPOGRAPHIE : deck autonome
    Style : édition imprimée / brutaliste doux, fond clair (projection)
    Stage fixe 1920×1080, scalé en JS pour tenir dans la fenêtre.
    ============================================================ */
@@ -301,7 +301,7 @@ html, body {
   padding: 10px 0;
 }
 .principes li::before {
-  content: counter(p, decimal-leading-zero) " — ";
+  content: counter(p, decimal-leading-zero) " · ";
   font-family: var(--font-mono);
   font-size: 30px; color: var(--mag);
 }

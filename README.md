@@ -1,4 +1,4 @@
-# Atypographie — deck autonome (sans Canva)
+# Atypographie : deck autonome (sans Canva)
 
 Présentation de 20 min sur l'atypographie, en HTML/CSS/JS pur, autonome (aucune
 connexion requise à l'ouverture : toutes les images sont dans `assets/`).
@@ -49,7 +49,7 @@ n'importe quelle slide peut embarquer une vidéo. Coller ce bloc dans une slide 
     <source src="assets/ma-video.mp4" type="video/mp4">
   </video>
   <span class="vid-badge"></span>
-  <span class="vid-hint mono">vidéo — clic : play / pause</span>
+  <span class="vid-hint mono">vidéo, clic : play/pause</span>
 </div>
 ```
 
