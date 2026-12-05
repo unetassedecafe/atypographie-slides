@@ -1,0 +1,59 @@
+# Atypographie — deck autonome (sans Canva)
+
+Présentation de 20 min sur l'atypographie, en HTML/CSS/JS pur, autonome (aucune
+connexion requise à l'ouverture : toutes les images sont dans `assets/`).
+
+## Lancer
+
+Ouvrir `index.html` dans un navigateur (double-clic suffit), ou servir le dossier :
+
+```bash
+cd atypographie-deck
+python3 -m http.server 8000   # puis http://localhost:8000
+```
+
+## Contrôles
+
+| Touche | Action |
+|---|---|
+| `→` `Espace` `PgDn` | slide suivante |
+| `←` `PgUp` | slide précédente |
+| `1`–`9` | aller à la slide N (1–9) |
+| `Home` / `End` | première / dernière slide |
+| `O` ou `Échap` | vue d'ensemble ( grille des 23 slides, cliquable ) |
+| `N` | afficher/masquer les notes du présentateur (timings 0:00–20:00) |
+| `F` | plein écran |
+| clic gauche/droite de la fenêtre | précédent / suivant |
+| swipe | navigation tactile |
+
+L'URL reflète la slide (`index.html#/9`) : rechargeable, bookmarkable.
+
+## Export PDF
+
+Fichier → Imprimer (`Ctrl/Cmd+P`) : une slide par page, 16:9 (`@page 13.333in 7.5in`).
+
+## Style
+
+Édition imprimée / brutaliste doux, pensée pour la projection (fond clair) :
+papier crème `#f5efe3`, encre `#17150f`, magenta `#d81b7a`, jaune `#f2c230`,
+grille 12 colonnes en filigrane, titres en capitales noires massives, images en
+« stickers » (bordure + ombre dure + rotation), marquee sur la slide titre.
+Stage fixe 1920×1080 scalé automatiquement à la fenêtre.
+
+## Contenu (23 slides, mêmes notes que le deck Canva)
+
+Titre · accroche « Ne lisez pas ce texte » · avant-propos Zelda/Tunic · programme ·
+définition · règle du jeu · pull not push · manifeste · 5 familles (images du manuel) ·
+galerie · ancêtres · tier list · 6 principes · le leurre (p. 183–184) · Vacua ·
+variantes Vacua · Orbitale · lire Orbitale · texte→objet · méthode · pièges ·
+ressources · fin.
+
+## Assets (`assets/`)
+
+- `manual-p*.png` : pages rendues du User Manual Atypography 1.0 (PDF 207 p.)
+- `fam-*.jpg`, `decoy-*.jpg` : extraits recadrés du manuel (familles, leurre)
+- `atype-*.jpg|png` : vignettes du site atypography.com
+- `vacua-*.png`, `vacua-og.png` : galerie du repo github.com/qjoly/vacua + og:image
+- `orbitale-og.png` : og:image de une-tasse-de-cafe.tngl.io/Orbital/
+- `zelda-sheikah.png` : alphabet Sheikah (Wikimedia Commons)
+- `tunic-*.jpg` : captures du jeu Tunic (repo aryanpingle/Runic)
