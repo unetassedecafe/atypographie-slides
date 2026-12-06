@@ -20,7 +20,7 @@ python3 -m http.server 8000   # puis http://localhost:8000
 | `←` `PgUp` | slide précédente |
 | `1`–`9` | aller à la slide N (1–9) |
 | `Home` / `End` | première / dernière slide |
-| `O` ou `Échap` | vue d'ensemble ( grille des 23 slides, cliquable ) |
+| `O` ou `Échap` | vue d'ensemble ( grille des 22 slides, cliquable ) |
 | `N` | afficher/masquer les notes du présentateur (timings 0:00–20:00) |
 | `F` | plein écran |
 | clic gauche/droite de la fenêtre | précédent / suivant |
@@ -66,7 +66,7 @@ grille 12 colonnes en filigrane, titres en capitales noires massives, images en
 « stickers » (bordure + ombre dure + rotation), marquee sur la slide titre.
 Stage fixe 1920×1080 scalé automatiquement à la fenêtre.
 
-## Contenu (23 slides, mêmes notes que le deck Canva)
+## Contenu (22 slides, mêmes notes que le deck Canva)
 
 Titre · accroche « Ne lisez pas ce texte » · avant-propos Zelda/Tunic · programme ·
 définition · règle du jeu · pull not push · manifeste · 5 familles (images du manuel) ·
