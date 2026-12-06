@@ -248,21 +248,18 @@ html, body {
 .quotes { list-style: none; margin-top: 70px; max-width: 900px; }
 .quotes li { font-size: 40px; margin-bottom: 26px; }
 
-/* slide 9 */
-.familles { margin-top: 26px; display: flex; flex-direction: column; gap: 12px; }
-.fam {
-  display: flex; gap: 28px; align-items: center;
-  border-bottom: 2px solid var(--line);
-  padding-bottom: 10px;
-}
-.fam-img {
-  width: 150px; height: 92px; object-fit: cover;
+/* slide 12 */
+.display.h-sm { font-size: 70px; }
+.slide-fam .familles { margin-top: 44px; display: grid; grid-template-columns: repeat(5, 1fr); gap: 22px; }
+.fam-card { padding: 18px; }
+.fam-card .fam-img {
+  display: block; width: 100%; height: 350px; object-fit: cover;
   border: 3px solid var(--ink);
   background: #fff;
-  flex: 0 0 auto;
 }
-.fam-t { font-size: 34px; }
-.fam .body.small { font-size: 22px; }
+.fam-card .fam-t { font-size: 30px; margin: 16px 0 10px 0; }
+.fam-card .body.small { font-size: 20px; line-height: 1.35; }
+.fam-card .mono.small { display: block; margin-top: 10px; font-size: 17px; color: var(--sage); }
 
 /* slide 10 */
 .galerie {
