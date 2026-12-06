@@ -205,6 +205,25 @@ html, body {
 .deux-col { display: flex; gap: 70px; margin-top: 60px; align-items: flex-start; }
 .deux-col > div { flex: 1; }
 
+/* slide 5 : raisons */
+.slide-raisons .deux-col { margin-top: 40px; align-items: center; gap: 60px; }
+.ad-creep { width: 640px; flex: none; }
+.ad-creep img { width: 100%; max-height: 540px; object-fit: cover; }
+.raisons { list-style: none; counter-reset: r; flex: 1; }
+.raisons li {
+  counter-increment: r;
+  font-family: var(--font-serif);
+  font-size: 34px; line-height: 1.4;
+  border-left: 8px solid var(--mag);
+  padding: 12px 0 12px 28px;
+  margin-bottom: 28px;
+}
+.raisons li::before {
+  content: counter(r, decimal-leading-zero) " ";
+  font-family: var(--font-mono);
+  font-size: 26px; color: var(--mag);
+}
+
 /* slide rouge plein écran */
 .slide-rouge { background: #e0201b; }
 .slide-rouge .kicker { color: rgba(255, 255, 255, 0.75); }

@@ -20,7 +20,7 @@ python3 -m http.server 8000   # puis http://localhost:8000
 | `←` `PgUp` | slide précédente |
 | `1`–`9` | aller à la slide N (1–9) |
 | `Home` / `End` | première / dernière slide |
-| `O` ou `Échap` | vue d'ensemble ( grille des 23 slides, cliquable ) |
+| `O` ou `Échap` | vue d'ensemble ( grille des 24 slides, cliquable ) |
 | `N` | afficher/masquer les notes du présentateur (timings 0:00–20:00) |
 | `F` | plein écran |
 | clic gauche/droite de la fenêtre | précédent / suivant |
@@ -66,10 +66,10 @@ grille 12 colonnes en filigrane, titres en capitales noires massives, images en
 « stickers » (bordure + ombre dure + rotation), marquee sur la slide titre.
 Stage fixe 1920×1080 scalé automatiquement à la fenêtre.
 
-## Contenu (23 slides, mêmes notes que le deck Canva)
+## Contenu (24 slides, mêmes notes que le deck Canva)
 
 Titre · « Ne lisez pas ce texte » (slide rouge) · trop de bruit · pull not push ·
-définition (image atype) · règle du jeu · frontière (codes : Dotsies, shorthand) ·
+raisons d'exister (image Ad Creep) · définition (image atype) · règle du jeu · frontière (codes : Dotsies, shorthand) ·
 manifeste · 6 principes · avant-propos Zelda/Sennaar/Tunic · 5 familles (images du
 manuel) · galerie · ancêtres · le leurre (p. 183–184) · Vacua · variantes Vacua ·
 Orbitale · lire Orbitale · texte→objet · méthode · pièges · ressources · fin.
@@ -83,4 +83,5 @@ Orbitale · lire Orbitale · texte→objet · méthode · pièges · ressources 
 - `orbitale-og.png` : og:image de une-tasse-de-cafe.tngl.io/Orbital/
 - `zelda-sheikah.png` : alphabet Sheikah (Wikimedia Commons)
 - `logo-chat-kimi.svg` : logo Chat Kimi (slides Titre et Fin)
+- `ad-creep.jpg` : visuel « Ad Creep » (slide Raisons)
 - `tunic-*.jpg` : captures du jeu Tunic (repo aryanpingle/Runic)
