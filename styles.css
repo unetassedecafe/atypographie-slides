@@ -178,6 +178,7 @@ html, body {
 /* slide 1 */
 .cover-sticker { position: absolute; right: 110px; top: 240px; width: 560px; }
 .cover-sticker img { max-height: 640px; }
+.logo-kimi { position: absolute; left: 90px; bottom: 80px; width: 170px; }
 
 /* slide 2 */
 .accroche-img { position: absolute; left: 90px; top: 420px; width: 880px; }
@@ -360,6 +361,7 @@ html, body {
 .fin-img { position: absolute; right: 100px; top: 330px; width: 620px; }
 .fin-img img { max-height: 560px; }
 .merci { position: absolute; left: 90px; bottom: 120px; font-size: 120px; color: var(--mag); }
+.logo-kimi-fin { position: absolute; left: 520px; bottom: 140px; width: 130px; }
 
 /* ---------- chrome (compteur, notes, progression) ---------- */
 

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 570" width="490" height="570">
+<title>CHAT KIMI — atypographie</title>
+<g fill="none" stroke="#000" stroke-width="3">
+  <ellipse cx="245" cy="285" rx="60.00" ry="70.20"/>
+  <ellipse cx="245" cy="285" rx="84.50" ry="98.86"/>
+  <ellipse cx="245" cy="285" rx="109.00" ry="127.53"/>
+  <ellipse cx="245" cy="285" rx="133.50" ry="156.19"/>
+  <ellipse cx="245" cy="285" rx="158.00" ry="184.86"/>
+  <ellipse cx="245" cy="285" rx="182.50" ry="213.52"/>
+  <ellipse cx="245" cy="285" rx="207.00" ry="242.19"/>
+  <ellipse cx="245" cy="285" rx="231.50" ry="270.85"/>
+</g>
+<g fill="#000">
+  <circle cx="305.00" cy="285.00" r="6.5"/>
+  <circle cx="245.00" cy="186.13" r="6.5"/>
+  <circle cx="245.00" cy="383.87" r="6.5"/>
+  <circle cx="245.00" cy="412.53" r="6.5"/>
+  <circle cx="150.60" cy="395.45" r="6.5"/>
+  <circle cx="339.40" cy="395.45" r="6.5"/>
+  <circle cx="245.00" cy="100.14" r="6.5"/>
+  <circle cx="403.00" cy="285.00" r="6.5"/>
+  <circle cx="245.00" cy="469.86" r="6.5"/>
+  <circle cx="427.50" cy="285.00" r="6.5"/>
+  <circle cx="62.50" cy="285.00" r="6.5"/>
+  <circle cx="245.00" cy="42.81" r="6.5"/>
+  <circle cx="98.63" cy="456.25" r="6.5"/>
+  <circle cx="391.37" cy="456.25" r="6.5"/>
+  <circle cx="476.50" cy="285.00" r="6.5"/>
+  <circle cx="13.50" cy="285.00" r="6.5"/>
+</g>
+</svg>
