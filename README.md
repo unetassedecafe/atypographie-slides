@@ -1,4 +1,4 @@
-# Atypographie : deck autonome
+# Atypographie : deck autonome (sans Canva)
 
 Présentation de 20 min sur l'atypographie, en HTML/CSS/JS pur, autonome (aucune
 connexion requise à l'ouverture : toutes les images sont dans `assets/`).

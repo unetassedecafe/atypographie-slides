@@ -93,7 +93,7 @@ html, body {
 }
 
 /* apparition en cascade de chaque enfant direct de la slide active */
-.slide.active > *:not(.notes):not(.marquee) {
+.slide.active > *:not(.notes) {
   animation: rise 0.55s cubic-bezier(0.2, 0.75, 0.2, 1) both;
 }
 .slide.active > .sticker { animation: pop 0.65s cubic-bezier(0.2, 0.9, 0.3, 1.25) both; }
@@ -174,23 +174,6 @@ html, body {
 }
 .tilt-l { --rot: -2.2deg; }
 .tilt-r { --rot: 1.8deg; }
-
-.marquee {
-  position: absolute; left: 0; right: 0; bottom: 0;
-  border-top: 4px solid var(--ink);
-  background: var(--yellow);
-  overflow: hidden;
-  padding: 18px 0;
-}
-.marquee-track {
-  display: inline-block;
-  white-space: nowrap;
-  font-family: var(--font-mono);
-  font-weight: bold;
-  font-size: 34px;
-  animation: scroll 22s linear infinite;
-}
-@keyframes scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
 
 /* slide 1 */
 .cover-sticker { position: absolute; right: 110px; top: 240px; width: 560px; }
