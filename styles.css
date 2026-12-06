@@ -210,6 +210,23 @@ html, body {
 .deux-col { display: flex; gap: 70px; margin-top: 60px; align-items: flex-start; }
 .deux-col > div { flex: 1; }
 
+/* slide rouge plein écran */
+.slide-rouge { background: #e0201b; }
+.slide-rouge .kicker { color: rgba(255, 255, 255, 0.75); }
+.slide-rouge .kicker::before { color: #fff; }
+.display.mega-rouge {
+  color: #fff;
+  font-size: 235px;
+  line-height: 0.9;
+  margin-top: 90px;
+}
+.slide-rouge .punch {
+  position: absolute; left: 90px; bottom: 110px;
+  color: #fff; font-size: 34px; letter-spacing: 0.08em;
+  border: 3px solid #fff; padding: 12px 22px;
+  transform: rotate(-1.5deg);
+}
+
 /* slide "trop de bruit" */
 .bruit-txt { max-width: 760px; margin-top: 60px; font-size: 40px; }
 .bruit-img { position: absolute; right: 90px; top: 320px; width: 880px; }
