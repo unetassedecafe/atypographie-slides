@@ -176,9 +176,7 @@ html, body {
 .tilt-r { --rot: 1.8deg; }
 
 /* slide 1 */
-.cover-sticker { position: absolute; right: 110px; top: 240px; width: 560px; }
-.cover-sticker img { max-height: 640px; }
-.logo-kimi { position: absolute; left: 90px; bottom: 80px; width: 170px; }
+.logo-kimi-big { position: absolute; right: 150px; top: 200px; width: 600px; }
 
 /* slide 2 */
 .accroche-img { position: absolute; left: 90px; top: 420px; width: 880px; }
