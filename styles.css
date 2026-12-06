@@ -210,6 +210,12 @@ html, body {
 .deux-col { display: flex; gap: 70px; margin-top: 60px; align-items: flex-start; }
 .deux-col > div { flex: 1; }
 
+/* slide "trop de bruit" */
+.bruit-txt { max-width: 760px; margin-top: 60px; font-size: 40px; }
+.bruit-img { position: absolute; right: 90px; top: 320px; width: 880px; }
+.bruit-img img { max-height: 620px; }
+.un-col { margin-top: 60px; max-width: 980px; }
+
 .card {
   border: 4px solid var(--ink);
   padding: 36px;
