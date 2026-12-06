@@ -179,10 +179,6 @@ html, body {
 .logo-kimi-big { position: absolute; right: 150px; top: 200px; width: 600px; }
 
 /* slide 2 */
-.accroche-img { position: absolute; left: 90px; top: 420px; width: 880px; }
-.accroche-clair { position: absolute; right: 90px; top: 430px; width: 780px; }
-.accroche-clair .big { margin: 18px 0 30px 0; }
-
 /* slide 3 */
 .trio { display: flex; gap: 48px; margin-top: 50px; align-items: flex-start; }
 .trio .sticker { flex: 1; }
