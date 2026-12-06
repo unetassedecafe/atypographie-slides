@@ -69,8 +69,8 @@ Stage fixe 1920×1080 scalé automatiquement à la fenêtre.
 ## Contenu (24 slides, mêmes notes que le deck Canva)
 
 Titre · « Ne lisez pas ce texte » (slide rouge) · trop de bruit · pull not push ·
-raisons d'exister (image Ad Creep) · définition (image atype) · règle du jeu · frontière (codes : Dotsies, shorthand) ·
-manifeste · 6 principes · avant-propos Zelda/Sennaar/Tunic · 5 familles (images du
+raisons d'exister (image Ad Creep) · avant-propos Zelda/Sennaar/Tunic · définition (image atype) · règle du jeu · frontière (codes : Dotsies, shorthand) ·
+manifeste · 6 principes · 5 familles (images du
 manuel) · galerie · ancêtres · le leurre (p. 183–184) · Vacua · variantes Vacua ·
 Orbitale · lire Orbitale · texte→objet · méthode · pièges · ressources · fin.
 
