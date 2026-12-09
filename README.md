@@ -41,17 +41,22 @@ L'URL reflète la slide (`index.html#9`, 1-based) : rechargeable, bookmarkable.
 Impression navigateur (Ctrl/Cmd+P) : une slide par page 16:9, fonds conservés,
 chrome masqué, notes exclues. Ou en CLI : `npx rikiki export index.html --output deck.pdf`.
 
-## Thèmes
+## Thèmes (deck principal + variantes de test)
 
-- `rikiki/themes/atype.css` (deck principal, papier clair) : dérivé de Siliceum + couche « layer 4 » propre au projet :
-  police display **Unbounded** auto-hébergée (`rikiki/fonts/unbounded-*.woff2`), titres plus gros,
-  grille hairline en fond de slide, filet magenta épais sous les titres, cartes et figures en
-  « brutaliste doux » (bordure 3px + ombre dure 10-12px).
-- Variantes de test dans `tests/` :
-  - `tests/noir.html` → thème `atype-noir.css` (fond encre, accent magenta vif)
-  - `tests/poster.html` → thème `atype-poster.css` (fond jaune #f2c230, très contrasté)
-  - pour les régénérer après une modif de `index.html`, changer le <link> du thème et préfixer les chemins de `../`
-- Fond clair conservé pour la projection ; slide 2 rouge plein écran et slide 27 rethémées localement via des tokens en `style="..."`.
+- Deck principal : `rikiki/themes/atype.css` — papier clair, Unbounded en display, grille hairline,
+  filet magenta 6px, cartes/figures en brutaliste doux (bordure 3px + ombre dure 12px).
+  Fond clair pour la projection ; slides 2 (rouge) et 27 rethémées localement via `style="..."`.
+- Variantes structurellement différentes dans `tests/` (mêmes 27 slides, autre peau) :
+  - `tests/editorial.html` → `atype-editorial.css` : serif **Fraunces** italique, titres en minuscules,
+    à plat (pas d'ombre, filets fins), marges larges, fond uni
+  - `tests/poster.html` → `atype-poster.css` : fond jaune #f2c230, Unbounded 900 géant,
+    bords 5px + ombres 16px, cartes inclinées en alternance, grille épaisse, images contrastées
+  - `tests/noir.html` → `atype-noir.css` : style terminal, fond sombre, display en JetBrains Mono,
+    scanlines, accent vert, images en niveaux de gris, à plat
+- Polices auto-hébergées dans `rikiki/fonts/` : Unbounded (500/700/900), Fraunces (normal/italique),
+  + Source Sans Pro / JetBrains Mono (thème siliceum).
+- Pour régénérer une page de test après modif de `index.html` : changer le <link> du thème
+  et préfixer les chemins de `../` (voir `tests/*.html`).
 
 ## Vidéos
 

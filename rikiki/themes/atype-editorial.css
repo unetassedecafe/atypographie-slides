@@ -1,0 +1,46 @@
+/* ═══ Variante ÉDITORIAL : serif Fraunces italique, à plat, lowercase ═══ */
+@import url('./atype.css');
+
+:root {
+  --rik-font-display: 'Fraunces', Georgia, serif;
+  --rik-font-size-h1: 4.4rem;
+  --rik-font-size-section: 5.2rem;
+  --rik-font-size-display: 4.4rem;
+  --rik-font-size-mega: 4rem;
+  --rik-font-size-lead: 1.6rem;
+  --rik-font-size-body: 1.35rem;
+  --rik-slide-padding-x: 6rem;
+  --rik-slide-padding-y: 4.5rem;
+  --rik-accent: #d81b7a;
+  --deck-card-border: 1px solid rgba(23, 21, 15, 0.25);
+  --deck-card-shadow: none;
+  --deck-card-radius: 0;
+  --deck-figure-border: 1px solid rgba(23, 21, 15, 0.25);
+  --deck-figure-radius: 0;
+}
+
+/* fond uni, pas de grille */
+deck-split, deck-feature, deck-bento, deck-feature-cards { background-image: none; }
+
+/* titres : serif italique, minuscules, filet fin */
+deck-split h1[slot=title], deck-feature h1[slot=title], deck-bento h1[slot=title] {
+  font-family: var(--rik-font-display);
+  font-weight: 560;
+  font-style: italic;
+  text-transform: lowercase;
+  letter-spacing: 0;
+  border-bottom-width: 2px;
+}
+deck-punch { font-family: var(--rik-font-display); font-style: italic; text-transform: lowercase; font-weight: 600; }
+
+/* lead en serif italique */
+deck-split [slot=lead], deck-feature [slot=lead] {
+  font-family: var(--rik-font-display);
+  font-style: italic;
+  font-weight: 480;
+}
+
+/* figures et images à plat */
+deck-figure::part(media) { box-shadow: none; }
+deck-card img { border-bottom: 1px solid rgba(23, 21, 15, 0.25); aspect-ratio: 3 / 2; }
+deck-cell[plain] img { border: 1px solid rgba(23, 21, 15, 0.3); }
