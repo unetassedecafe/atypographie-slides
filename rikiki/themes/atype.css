@@ -584,3 +584,42 @@ deck-takeaway {
 
 /* le tiret du titre devient un bloc magenta */
 h1 .accent { background: var(--rik-accent); color: var(--rik-accent__on); padding: 0 0.12em; }
+
+/* filigrane : numéro de slide géant en contour, par slide active */
+body { overflow: hidden; }
+.bg-num {
+  position: fixed; right: -1.5rem; bottom: -6.5rem; z-index: 60; pointer-events: none;
+  font-family: var(--rik-font-display); font-weight: 900; font-size: 30rem; line-height: 0.8;
+  color: transparent; -webkit-text-stroke: 2px color-mix(in srgb, var(--rik-text-default) 9%, transparent);
+}
+body:has(deck-root > *:nth-of-type(1)[active]) .bg-num::after { content: "01"; }
+body:has(deck-root > *:nth-of-type(2)[active]) .bg-num::after { content: "02"; }
+body:has(deck-root > *:nth-of-type(3)[active]) .bg-num::after { content: "03"; }
+body:has(deck-root > *:nth-of-type(4)[active]) .bg-num::after { content: "04"; }
+body:has(deck-root > *:nth-of-type(5)[active]) .bg-num::after { content: "05"; }
+body:has(deck-root > *:nth-of-type(6)[active]) .bg-num::after { content: "06"; }
+body:has(deck-root > *:nth-of-type(7)[active]) .bg-num::after { content: "07"; }
+body:has(deck-root > *:nth-of-type(8)[active]) .bg-num::after { content: "08"; }
+body:has(deck-root > *:nth-of-type(9)[active]) .bg-num::after { content: "09"; }
+body:has(deck-root > *:nth-of-type(10)[active]) .bg-num::after { content: "10"; }
+body:has(deck-root > *:nth-of-type(11)[active]) .bg-num::after { content: "11"; }
+body:has(deck-root > *:nth-of-type(12)[active]) .bg-num::after { content: "12"; }
+body:has(deck-root > *:nth-of-type(13)[active]) .bg-num::after { content: "13"; }
+body:has(deck-root > *:nth-of-type(14)[active]) .bg-num::after { content: "14"; }
+body:has(deck-root > *:nth-of-type(15)[active]) .bg-num::after { content: "15"; }
+body:has(deck-root > *:nth-of-type(16)[active]) .bg-num::after { content: "16"; }
+body:has(deck-root > *:nth-of-type(17)[active]) .bg-num::after { content: "17"; }
+body:has(deck-root > *:nth-of-type(18)[active]) .bg-num::after { content: "18"; }
+body:has(deck-root > *:nth-of-type(19)[active]) .bg-num::after { content: "19"; }
+body:has(deck-root > *:nth-of-type(20)[active]) .bg-num::after { content: "20"; }
+body:has(deck-root > *:nth-of-type(21)[active]) .bg-num::after { content: "21"; }
+body:has(deck-root > *:nth-of-type(22)[active]) .bg-num::after { content: "22"; }
+body:has(deck-root > *:nth-of-type(23)[active]) .bg-num::after { content: "23"; }
+body:has(deck-root > *:nth-of-type(24)[active]) .bg-num::after { content: "24"; }
+body:has(deck-root > *:nth-of-type(25)[active]) .bg-num::after { content: "25"; }
+body:has(deck-root > *:nth-of-type(26)[active]) .bg-num::after { content: "26"; }
+body:has(deck-root > *:nth-of-type(27)[active]) .bg-num::after { content: "27"; }
+body:has(deck-root > *:nth-of-type(28)[active]) .bg-num::after { content: "28"; }
+body:has(deck-root > *:nth-of-type(29)[active]) .bg-num::after { content: "29"; }
+body:has(deck-root > *:nth-of-type(30)[active]) .bg-num::after { content: "30"; }
+body:has(deck-root > *:nth-of-type(31)[active]) .bg-num::after { content: "31"; }

@@ -46,7 +46,7 @@ chrome masqué, notes exclues. Ou en CLI : `npx rikiki export index.html --outpu
 - Deck principal : `rikiki/themes/atype.css` — papier clair, Unbounded en display, grille hairline,
   filet magenta 6px, cartes/figures en brutaliste doux (bordure 3px + ombre dure 12px).
   Fond clair pour la projection ; slides 2 (rouge) et 27 rethémées localement via `style="..."`.
-- Variantes structurellement différentes dans `tests/` (mêmes 27 slides, autre peau) :
+- Variantes structurellement différentes dans `tests/` (mêmes 31 slides, autre peau) :
   - `tests/editorial.html` → `atype-editorial.css` : serif **Fraunces** italique, titres en minuscules,
     à plat (pas d'ombre, filets fins), marges larges, fond uni
   - `tests/poster.html` → `atype-poster.css` : fond jaune #f2c230, Unbounded 900 géant,
@@ -69,7 +69,7 @@ N'importe quelle cellule peut embarquer une vidéo (auto-fit) :
 </deck-grid>
 ```
 
-## Contenu (27 slides)
+## Contenu (31 slides : 27 contenus + 4 intertitres de chapitre)
 
 Titre (logo Chat Kimi) · « Ne lisez pas ce texte » (slide rouge plein écran) ·
 trop de bruit · pull not push · raisons d'exister (image Ad Creep) ·
