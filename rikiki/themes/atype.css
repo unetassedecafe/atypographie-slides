@@ -623,3 +623,18 @@ body:has(deck-root > *:nth-of-type(28)[active]) .bg-num::after { content: "28"; 
 body:has(deck-root > *:nth-of-type(29)[active]) .bg-num::after { content: "29"; }
 body:has(deck-root > *:nth-of-type(30)[active]) .bg-num::after { content: "30"; }
 body:has(deck-root > *:nth-of-type(31)[active]) .bg-num::after { content: "31"; }
+
+/* numéro de chapitre géant */
+deck-section::part(num) {
+  font-family: var(--rik-font-display);
+  font-weight: 900;
+  font-size: 10rem;
+  line-height: 1;
+  color: var(--rik-accent);
+}
+
+/* mot en contour (couverture) */
+h1 .outline { color: transparent; -webkit-text-stroke: 3px var(--rik-text-default); }
+
+/* filigrane blanc sur la slide rouge */
+body:has(deck-root > *:nth-of-type(2)[active]) .bg-num { -webkit-text-stroke-color: rgba(255, 255, 255, 0.3); }
