@@ -561,3 +561,26 @@ deck-card img {
 /* cellules galerie / variantes : bordure fine */
 deck-cell:not([plain]) { border: 2px solid var(--rik-text-default); }
 deck-cell[plain] img { border: 2px solid color-mix(in srgb, var(--rik-text-default) 35%, transparent); }
+
+/* ═══ couche créative ═══ */
+
+/* mots forts surlignés en magenta doux */
+deck-md strong, deck-card p strong {
+  background: var(--rik-accent--soft);
+  box-shadow: 0 0 0 3px var(--rik-accent--soft);
+  border-radius: 3px;
+}
+
+/* .accent dans les titres */
+h1 .accent { color: var(--rik-accent); }
+
+/* cellules d'images : ombre légère pour détacher du fond */
+deck-cell[plain] { box-shadow: 6px 6px 0 color-mix(in srgb, var(--rik-text-default) 18%, transparent); }
+
+/* slide rouge : fines rayures diagonales (ne change pas la bounding box) */
+deck-takeaway {
+  background-image: repeating-linear-gradient(-45deg, rgba(255, 255, 255, 0.07) 0 14px, transparent 14px 28px);
+}
+
+/* le tiret du titre devient un bloc magenta */
+h1 .accent { background: var(--rik-accent); color: var(--rik-accent__on); padding: 0 0.12em; }
