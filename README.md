@@ -41,13 +41,17 @@ L'URL reflète la slide (`index.html#9`, 1-based) : rechargeable, bookmarkable.
 Impression navigateur (Ctrl/Cmd+P) : une slide par page 16:9, fonds conservés,
 chrome masqué, notes exclues. Ou en CLI : `npx rikiki export index.html --output deck.pdf`.
 
-## Thème
+## Thèmes
 
-`rikiki/themes/atype.css` : dérivé du thème Siliceum (papier clair, Source Sans Pro
-auto-hébergée), palette propre au projet : papier `#f5efe3`, encre `#17150f`,
-magenta `#d81b7a`, sage `#5d786a`, jaune `#e3b505`. Fond clair pensé pour la
-projection. Une slide se rethème localement via des tokens en `style="..."`
-(exemples : slides 2 rouge et 27 fin).
+- `rikiki/themes/atype.css` (deck principal, papier clair) : dérivé de Siliceum + couche « layer 4 » propre au projet :
+  police display **Unbounded** auto-hébergée (`rikiki/fonts/unbounded-*.woff2`), titres plus gros,
+  grille hairline en fond de slide, filet magenta épais sous les titres, cartes et figures en
+  « brutaliste doux » (bordure 3px + ombre dure 10-12px).
+- Variantes de test dans `tests/` :
+  - `tests/noir.html` → thème `atype-noir.css` (fond encre, accent magenta vif)
+  - `tests/poster.html` → thème `atype-poster.css` (fond jaune #f2c230, très contrasté)
+  - pour les régénérer après une modif de `index.html`, changer le <link> du thème et préfixer les chemins de `../`
+- Fond clair conservé pour la projection ; slide 2 rouge plein écran et slide 27 rethémées localement via des tokens en `style="..."`.
 
 ## Vidéos
 

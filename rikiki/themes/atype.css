@@ -6,7 +6,7 @@
    values change. Components & decks don't care which theme is active.
    ════════════════════════════════════════════════════════════════ */
 
-@import url('./siliceum-fonts.css');
+@import url('./atype-fonts.css');
 
 :root {
   /* ─────────────────────────────────────────────────────────────
@@ -502,3 +502,62 @@ deck-root table[data-rik-table] tr[data-pending] {
     print-color-adjust: exact;
   }
 }
+
+
+/* ════════════════════════════════════════════════════════════════
+   LAYER 4 · Atype overrides (par-dessus siliceum)
+   ════════════════════════════════════════════════════════════════ */
+:root {
+  /* typo display plus travaillée */
+  --rik-font-display: 'Unbounded', 'Source Sans Pro', system-ui, sans-serif;
+  --rik-font-size-h1: 3.8rem;
+  --rik-font-size-section: 5rem;
+  --rik-font-size-display: 3.8rem;
+  --rik-font-size-mega: 3.6rem;
+  --rik-font-size-lead: 1.5rem;
+  --rik-font-size-body: 1.3rem;
+
+  --rik-slide-padding-x: 5rem;
+  --rik-slide-padding-y: 4rem;
+
+  /* cartes et figures façon brutaliste doux */
+  --deck-card-border: 3px solid var(--rik-text-default);
+  --deck-card-radius: 4px;
+  --deck-card-shadow: 10px 10px 0 var(--rik-text-default);
+  --deck-card-padding-x: 1.6rem;
+  --deck-card-padding-y: 1.4rem;
+  --deck-figure-border: 3px solid var(--rik-text-default);
+  --deck-figure-radius: 4px;
+  --deck-figure-bg: var(--rik-surface-raised);
+}
+
+/* grille hairline en fond de slide (les règles externes gagnent sur :host) */
+deck-split, deck-feature, deck-bento, deck-feature-cards {
+  background-image:
+    linear-gradient(color-mix(in srgb, var(--rik-text-default) 5%, transparent) 1px, transparent 1px),
+    linear-gradient(90deg, color-mix(in srgb, var(--rik-text-default) 5%, transparent) 1px, transparent 1px);
+  background-size: 96px 96px;
+}
+
+/* titres : filet accent plus épais */
+deck-split h1[slot=title], deck-feature h1[slot=title], deck-bento h1[slot=title] {
+  border-bottom-width: 6px;
+  letter-spacing: -0.01em;
+}
+
+/* figures : ombre dure */
+deck-figure::part(media) {
+  box-shadow: 12px 12px 0 color-mix(in srgb, var(--rik-text-default) 90%, transparent);
+}
+
+/* images dans les cartes (5 familles) */
+deck-card img {
+  display: block; width: calc(100% + 2 * var(--deck-card-padding-x));
+  margin: calc(-1 * var(--deck-card-padding-y)) calc(-1 * var(--deck-card-padding-x)) var(--deck-card-gap, 0.75rem);
+  border-bottom: 3px solid var(--rik-text-default);
+  object-fit: cover; aspect-ratio: 5 / 2;
+}
+
+/* cellules galerie / variantes : bordure fine */
+deck-cell:not([plain]) { border: 2px solid var(--rik-text-default); }
+deck-cell[plain] img { border: 2px solid color-mix(in srgb, var(--rik-text-default) 35%, transparent); }

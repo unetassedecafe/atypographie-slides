@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Atypographie — test NOIR</title>
+<link rel="stylesheet" href="../rikiki/themes/atype-noir.css">
+<script type="module" src="../rikiki/dist/index.js"></script>
+<script type="module" src="../rikiki/dist/deck-figure.js"></script>
+</head>
+<body>
+
+<deck-root transition="fade">
+
+  <!-- 01 · TITRE -->
+  <deck-split cols="1-1" eyebrow="conférence · 20 min · Quentin Joly · une tasse de café">
+    <h1 slot="title">ATYPO<span class="accent">-</span><br>GRAPHIE</h1>
+    <p slot="lead" class="lead">réapprendre à lire.</p>
+    <deck-md slot="left">
+Une conférence sur le mouvement qui cache le texte dans la forme, et le rend lisible avec un peu d'effort.
+    </deck-md>
+    <deck-figure slot="right" src="../assets/logo-chat-kimi.svg" alt="Logo Chat Kimi" style="--deck-figure-max-height:38cqh"></deck-figure>
+    <deck-notes>[0:00–0:30] Accueil. « Aujourd'hui, on va réapprendre à lire. » 20 minutes sur l'atypographie.</deck-notes>
+  </deck-split>
+
+  <!-- 02 · ROUGE : NE LISEZ PAS CE TEXTE -->
+  <deck-takeaway
+    style="--rik-surface-inverse:#e0201b; --rik-text-inverse:#ffffff; --rik-text-inverse--muted:rgba(255,255,255,0.85); --rik-text-inverse--faint:rgba(255,255,255,0.65); --rik-accent:#ffffff; --rik-border-inverse:rgba(255,255,255,0.4); --rik-status-danger:#ffffff;">
+    <deck-kicker style="color:rgba(255,255,255,0.8)">avant de parler de typographie</deck-kicker>
+    <deck-punch size="mega">NE LISEZ PAS CE TEXTE&nbsp;!</deck-punch>
+    <p class="caption">vous venez de le lire. c'est raté.</p>
+    <deck-notes>[0:30–1:00] Vous venez de lire « Ne lisez pas ce texte ». C'est raté : on ne peut pas ne pas lire. C'est tout le sujet.</deck-notes>
+  </deck-takeaway>
+
+  <!-- 03 · TROP DE BRUIT -->
+  <deck-split cols="1-1" eyebrow="on se fait agresser par des polices · p. 11">
+    <h1 slot="title">TROP DE<br>BRUIT.</h1>
+    <p slot="lead">Le texte ordinaire <strong>crie</strong> : la lecture automatique nous attrape sans qu'on le demande.</p>
+    <deck-figure slot="right" src="../assets/ads-wall-posters.jpg" alt="Mur couvert d'affiches publicitaires qui crient toutes en même temps" style="--deck-figure-max-height:38cqh" caption="mur d'affiches, Hong Kong · Wikimedia Commons"></deck-figure>
+    <deck-notes>[1:00–1:40] Le texte ordinaire crie (push) : on se fait agresser par des polices. Trop de bruit, la lecture automatique nous attrape sans qu'on le demande. Exemple : un mur d'affiches.</deck-notes>
+  </deck-split>
+
+  <!-- 04 · PULL NOT PUSH -->
+  <deck-feature eyebrow="la réponse de l'atype · p. 11">
+    <h1 slot="title">PULL,<br>NOT PUSH.</h1>
+    <p slot="lead" class="lead">« Instinctual reading blocker » : le cerveau doit d'abord déchiffrer, il choisit de lire.</p>
+    <deck-card color="yellow">
+      <h3>INTRIGUE.</h3>
+      <p>L'atype ne crie pas. Il bloque la lecture automatique, et c'est le cerveau qui décide de lire.</p>
+    </deck-card>
+    <deck-notes>[1:40–2:20] L'Atype intrigue (pull) : « instinctual reading blocker », le cerveau ne lit plus en automatique, il choisit de lire.</deck-notes>
+  </deck-feature>
+
+  <!-- 05 · RAISONS -->
+  <deck-split cols="2-1" eyebrow="pourquoi l'atypographie existe">
+    <h1 slot="title">TROIS RAISONS<br>D'EXISTER.</h1>
+    <deck-figure slot="left" src="../assets/ad-creep.jpg" alt="Publicité « Ad Creep » : le texte qui nous colle partout" style="--deck-figure-max-height:44cqh" caption="le texte nous agresse, partout"></deck-figure>
+    <deck-md slot="right">
+1. **Le texte nous agresse.** Il est partout, on lit sans le vouloir, on sature.
+2. **On peut cacher des messages.** Le texte habite un objet, un mur, sans&nbsp;crier.
+3. **Ça crée du lien.** Déchiffrer ensemble un texte caché crée un sentiment d'appartenance.
+    </deck-md>
+    <deck-notes>[2:20–3:10] Trois raisons d'exister pour l'atypographie. 1. Le texte nous agresse, il est partout, on lit sans le vouloir, on sature (image : publicité Ad Creep). 2. Cacher des messages : le texte peut habiter un objet ou un mur sans crier. 3. Créer du lien : déchiffrer ensemble un texte caché crée un sentiment d'appartenance.</deck-notes>
+  </deck-split>
+
+  <!-- 06 · AVANT-PROPOS ZELDA / SENNAAR / TUNIC -->
+  <deck-split cols="3" eyebrow="avant-propos">
+    <h1 slot="title">LES JEUX VIDÉO<br>ONT DÉJÀ FAIT ÇA.</h1>
+    <p slot="lead">Même principe que l'Atype : <strong>lisible avec un peu d'effort, sans clé secrète.</strong></p>
+    <deck-figure slot="a" src="../assets/zelda-sheikah.png" alt="Alphabet Sheikah de Zelda" style="--deck-figure-max-height:38cqh" caption="Zelda BOTW / TOTK · alphabet Sheikah, gravé sur les tours"></deck-figure>
+    <deck-figure slot="b" src="../assets/sennaar-journal.jpg" alt="Chants of Sennaar : le journal déchiffre les glyphes" style="--deck-figure-max-height:38cqh" caption="Chants of Sennaar (2023) · le journal déchiffre les glyphes, niveau par niveau"></deck-figure>
+    <deck-figure slot="c" src="../assets/tunic-trunic.jpg" alt="Tunic : « Secret Legend! » en renardien (Trunic)" style="--deck-figure-max-height:38cqh" caption="Tunic · « Secret Legend! » en renardien, chaque rune = un phonème (manuel p. 21 et 54)"></deck-figure>
+    <deck-notes>[3:10–4:00] Avant-propos : Zelda BOTW/TOTK = alphabet Sheikah, gravé sur les tours. Sennaar = le journal déchiffre les glyphes. Tunic = le Trunic, chaque rune = un phonème, appris dans le manuel du jeu. Lisible avec un peu d'effort, sans clé secrète.</deck-notes>
+  </deck-split>
+
+  <!-- 07 · LECTURE BRUTE -->
+  <deck-feature eyebrow="exercice · lisons ensemble" fill>
+    <h1 slot="title">LISEZ ÇA.</h1>
+    <p slot="lead" class="lead">Illisible au premier abord. C'est le but.</p>
+    <deck-figure src="../assets/dechiffre-brut.png" alt="Phrase écrite en police atype, illisible au premier abord" style="--deck-figure-max-height:38cqh"></deck-figure>
+    <deck-notes>[4:00–4:30] Exercice : voici une phrase écrite en atype. Personne ne lit au premier abord, et c'est voulu. On va la déchiffrer en deux étapes.</deck-notes>
+  </deck-feature>
+
+  <!-- 08 · DÉCHIFFRAGE 1 -->
+  <deck-split cols="2-1" eyebrow="étape 1 · les lignes">
+    <h1 slot="title">TROIS LIGNES,<br>DES LETTRES.</h1>
+    <deck-figure slot="left" src="../assets/dechiffre-lignes.png" alt="Le texte atype avec les trois lignes séparées et les lettres qui reviennent en couleur"></deck-figure>
+    <deck-md slot="right">
+- Deux traits séparent les trois lignes de texte, comme dans un paragraphe.
+- Une couleur marque une lettre qui revient plusieurs fois. Le même glyphe, la même lettre.
+    </deck-md>
+    <deck-notes>[4:30–5:00] Étape 1 : les lignes horizontales découpent le texte en trois lignes. Les couleurs montrent les lettres récurrentes : même forme, même lettre.</deck-notes>
+  </deck-split>
+
+  <!-- 09 · DÉCHIFFRAGE 2 -->
+  <deck-split cols="2-1" eyebrow="étape 2 · la grille">
+    <h1 slot="title">LA GRILLE RÉVÈLE<br>LES GLYPHES.</h1>
+    <deck-figure slot="left" src="../assets/dechiffre-grille.png" alt="Le texte atype découpé en cellules par une grille rouge, un glyphe par cellule"></deck-figure>
+    <deck-md slot="right">
+- La grille découpe le texte en cellules. Une cellule, un glyphe.
+- On lit la forme du glyphe, on retrouve la lettre de l'alphabet. La forme seule suffit, pas de clé secrète.
+    </deck-md>
+    <deck-notes>[5:00–5:30] Étape 2 : la grille verticale découpe chaque ligne en glyphes. Une cellule = un glyphe, sa forme renvoie à une lettre usuelle. C'est la règle du jeu : déchiffrable par tous avec un peu de temps, sans apprentissage.</deck-notes>
+  </deck-split>
+
+  <!-- 10 · DÉFINITION -->
+  <deck-split cols="1-1" eyebrow="définition officielle · User Manual p. 8">
+    <h1 slot="title">LISIBLE, MAIS CACHÉ<br>AU PREMIER REGARD.</h1>
+    <p slot="lead">« A » ne vaut ni « anti » ni « abstract » : il vaut <strong>« without »</strong>, « not ».</p>
+    <deck-figure slot="right" style="--deck-figure-max-height:44cqh" src="../assets/atype-x-e84f008de49542748baec72abc18bc76.jpg" alt="« Atypography is making reading visible in another way » écrit en police atype" caption="« Atypography is making reading visible in another way. »"></deck-figure>
+    <deck-notes>[5:30–6:20] Définition officielle (User Manual p. 8) : lisible mais caché au premier regard. Le A = « without », pas « anti ». L'image dit « Atypography is making reading visible in another way » en atype : illisible au premier abord, déchiffrable ensuite.</deck-notes>
+  </deck-split>
+
+  <!-- 11 · RÈGLE DU JEU -->
+  <deck-feature eyebrow="la règle du jeu · p. 10" spread="center">
+    <h1 slot="title"><span class="accent">NO UNIVERSALITY,<br>NO ATYPOGRAPHY.</span></h1>
+    <deck-grid cols="2" gap="4">
+      <deck-md>
+On déchiffre à partir de la **forme seule** des glyphes, sans clé.
+      </deck-md>
+      <deck-md>
+**Le test du papier :** une feuille atype, l'alphabet de référence. Si la majorité arrive à lire, la police passe le test.
+      </deck-md>
+    </deck-grid>
+    <deck-notes>[6:20–7:10] Règle du jeu (p. 10) : « No universality, no atypography. » On déchiffre à partir de la forme seule. Test du papier : si la majorité lit, c'est valide.</deck-notes>
+  </deck-feature>
+
+  <!-- 12 · FRONTIÈRE -->
+  <deck-split cols="1-1" eyebrow="la frontière · manifeste, p. 10">
+    <h1 slot="title">CE N'EST PAS<br>DE L'ATYPE.</h1>
+    <p slot="lead">« No universality, no atypography. » (manifeste, p. 10)</p>
+    <deck-card slot="left">
+      <h3>Dotsies · un code.</h3>
+      <p>Des points sur cinq colonnes. Il faut la clé pour lire, sinon personne ne déchiffre.</p>
+    </deck-card>
+    <deck-card slot="right">
+      <h3>Shorthand (sténographie) · un code.</h3>
+      <p>Des symboles inventés pour écrire vite. Seuls ceux qui ont appris le système les lisent.</p>
+    </deck-card>
+    <deck-notes>[7:10–7:50] La frontière : Dotsies (points sur cinq colonnes) et le shorthand, la sténographie (symboles inventés, réservés aux initiés) sont des codes, pas de l'Atype. Manifeste p. 10 : « No universality, no atypography. » Un glyph inventé qui s'écarte du système d'écriture établi n'est pas de l'a-type. L'Atype garde les formes familières de l'alphabet, donc chacun déchiffre avec un peu de temps.</deck-notes>
+  </deck-split>
+
+  <!-- 13 · MANIFESTE -->
+  <deck-split cols="1-1" eyebrow="le manifeste · User Manual p. 8">
+    <h1 slot="title">« WE SOLVE THE PROBLEM<br>WITH ATYPOGRAPHY. »</h1>
+    <deck-md slot="left">
+- « We are the subconscious of typography. »
+- « It's not text, but it is. »
+    </deck-md>
+    <deck-figure slot="right" src="../assets/manual-p8.png" alt="Page du manifeste Atypography" style="--deck-figure-max-height:44cqh" caption="User Manual p. 8"></deck-figure>
+    <deck-notes>[7:50–8:30] Le manifeste (p. 8) : « We solve the problem with atypography. », « We are the subconscious of typography. », « It's not text, but it is. »</deck-notes>
+  </deck-split>
+
+  <!-- 14 · PRINCIPES -->
+  <deck-feature eyebrow="les 6 Key Principles · User Manual p. 14-15">
+    <h1 slot="title">SIX PRINCIPES,<br>UNE RÈGLE D'OR.</h1>
+    <p slot="lead" class="lead">« The fewer graphic variations, the better. » (p. 16)</p>
+    <deck-grid cols="3" gap="3">
+      <deck-point><h3>Writing System</h3></deck-point>
+      <deck-point><h3>Abstraction</h3></deck-point>
+      <deck-point><h3>Applicability</h3></deck-point>
+      <deck-point><h3>Encryption</h3></deck-point>
+      <deck-point><h3>Universality</h3></deck-point>
+      <deck-point><h3>Visual forms</h3></deck-point>
+    </deck-grid>
+    <deck-notes>[8:30–9:20] Les 6 Key Principles (p. 14-15) : Writing System, Abstraction, Applicability, Encryption, Universality, Visual forms. Règle d'or (p. 16) : « The fewer graphic variations, the better. »</deck-notes>
+  </deck-feature>
+
+  <!-- 15 · 5 FAMILLES -->
+  <deck-feature eyebrow="les 5 familles du manuel · p. 20 à 168" fill style="--rik-font-size-h1:3.2rem">
+    <h1 slot="title">CINQ MANIÈRES D'ÉCRIRE AUTREMENT.</h1>
+    <deck-grid cols="5" gap="3">
+      <deck-card><img src="../assets/fam-biometric.jpg" alt="Kvar"><h3>Biometric</h3><p>La lettre naît d'un corps ou d'un geste. <code>Kvar, Epetri, Midis, Ricetta</code></p></deck-card>
+      <deck-card><img src="../assets/fam-alteration.jpg" alt="Schaltkreis"><h3>Alteration</h3><p>La lettre est modifiée, mais reconnaissable. <code>Schaltkreis, Kvadrug, Vitkovac, TLOCRT</code></p></deck-card>
+      <deck-card><img src="../assets/fam-distorted.jpg" alt="Avet"><h3>Distorted</h3><p>La forme est déformée, tordue. <code>Avet, Reciprocal</code></p></deck-card>
+      <deck-card><img src="../assets/fam-patterned.jpg" alt="Zrak"><h3>Patterned</h3><p>Le texte se lit dans un motif. <code>Zrak, Popliteal, Placeholder</code></p></deck-card>
+      <deck-card><img src="../assets/fam-modular.jpg" alt="Diodes"><h3>Modular</h3><p>La lettre se construit sur une grille. <code>Diodes, Vertikolo, Braille 4 Sighted, et Vacua</code></p></deck-card>
+    </deck-grid>
+    <deck-notes>[9:20–10:10] Les 5 familles du manuel : Biometric (p. 20), Alteration (p. 101), Distorted (p. 156), Patterned (p. 160), Modular (p. 168). Chaque famille est une carte avec un extrait du manuel. Modular mène à Vacua, présentée plus loin.</deck-notes>
+  </deck-feature>
+
+  <!-- 16 · GALERIE -->
+  <deck-feature eyebrow="galerie · le bundle Atype, atypography.com" fill>
+    <h1 slot="title">TREIZE POLICES,<br>TREIZE MINI-SYSTÈMES.</h1>
+    <deck-grid cols="4" gap="3" style="grid-auto-rows:1fr">
+      <deck-cell plain><img src="../assets/atype-28-424731_8a53795a43e7446da1ffdc2383eea1d7.jpg" alt="Police atype"></deck-cell>
+      <deck-cell plain><img src="../assets/atype-02-424731_0d7da5e9cc934b5393203351f7e887fb.jpg" alt="Police atype"></deck-cell>
+      <deck-cell plain><img src="../assets/atype-17-424731_4a6007b55f734f1eb19b71a0f9ef05f0.jpg" alt="Police atype"></deck-cell>
+      <deck-cell plain><img src="../assets/atype-04-424731_20002eec7bf743fa9d3700d22b6f8223.jpg" alt="Police atype"></deck-cell>
+      <deck-cell plain><img src="../assets/atype-07-424731_25ce765e8d804a1589a39979253a86e2.jpg" alt="Police atype"></deck-cell>
+      <deck-cell plain><img src="../assets/atype-22-424731_640a0b1000a84ca5a7b8cbbc05603417.jpg" alt="Police atype"></deck-cell>
+      <deck-cell plain><img src="../assets/atype-44-424731_ebad6cbef89949bf89f7f1764b0eaaa9.jpg" alt="Police atype"></deck-cell>
+      <deck-cell plain><img src="../assets/atype-05-424731_20cbbef4549f4c5880e8b62ae0bcc110.jpg" alt="Police atype"></deck-cell>
+      <deck-cell plain><img src="../assets/atype-15-424731_45fcec2d2b804a93adf8c78e4ed796be.jpg" alt="Police atype"></deck-cell>
+      <deck-cell plain><img src="../assets/atype-16-424731_4879d1df330447aaa7974e2f39fed22c.jpg" alt="Police atype"></deck-cell>
+      <deck-cell plain><img src="../assets/atype-40-424731_d56c532e219143c28a67536d46b76b7c.jpg" alt="Police atype"></deck-cell>
+      <deck-cell plain><img src="../assets/atype-19-424731_53a22b7c8eb94a7fa35d8dc084d9dc9b.jpg" alt="Police atype"></deck-cell>
+    </deck-grid>
+    <deck-notes>[10:10–10:50] Galerie : 13 polices du bundle Atype, avec leurs vraies vignettes. Chacune est un mini-système à réapprendre.</deck-notes>
+  </deck-feature>
+
+  <!-- 17 · ANCÊTRES -->
+  <deck-feature eyebrow="ancêtres · p. 15 du manuel">
+    <h1 slot="title">UNE IDÉE<br>PLUS VIEILLE QUE NOUS.</h1>
+    <deck-md>
+- **New Alphabet**, Wim Crouwel 1967 : une grille 5×7. <span class="accent">Vacua en descend directement.</span>
+- **Dotsies** : des points sur 5 colonnes. Un contre-exemple, c'est un code.
+- **Ambigrammes** : lisibles dans les deux sens.
+- **Cryptographie visuelle** : cacher du texte dans une image.
+    </deck-md>
+    <deck-notes>[10:50–11:30] Ancêtres : New Alphabet de Wim Crouwel (1967, grille 5×7, Vacua en descend directement), Dotsies (contre-exemple, c'est un code), ambigrammes, cryptographie visuelle. Le manuel (p. 15) formalise une idée ancienne.</deck-notes>
+  </deck-feature>
+
+  <!-- 18 · LE LEURRE -->
+  <deck-split cols="1-1" eyebrow="technique · decoy, User Manual p. 182-184">
+    <h1 slot="title">LE LEURRE<br>(DECOY).</h1>
+    <deck-md slot="left">
+**Deux couches dans une même image :**
+
+1. un sujet banal qui absorbe l'attention ;
+2. un texte atype caché dessous.
+    </deck-md>
+    <deck-grid slot="right" cols="2" gap="3">
+      <deck-figure src="../assets/decoy-hug.jpg" alt="Poster free HUG day, HUG en Epetri composé du slogan War Is Peace" caption="p. 183 : « free HUG day », HUG en Epetri = « War Is Peace… » répété" style="--deck-figure-max-height:32cqh"></deck-figure>
+      <deck-figure src="../assets/decoy-birthday.jpg" alt="Carte We wish you a happy birthday en Kvadrug" caption="p. 184 : carte « happy birthday » en Kvadrug" style="--deck-figure-max-height:34cqh"></deck-figure>
+    </deck-grid>
+    <deck-notes>[11:30–12:20] Decoy (p. 182) : deux couches, un sujet banal qui absorbe l'attention et un texte atype caché dessous. Exemple : HUG en Epetri, composé du slogan « War Is Peace… » répété. Vraies pages du manuel p. 183-184.</deck-notes>
+  </deck-split>
+
+  <!-- 19 · VACUA -->
+  <!-- Pour embarquer une vidéo : remplacer une figure par
+       <deck-cell plain><video controls src="../assets/ma-video.mp4"></video></deck-cell> -->
+  <deck-feature eyebrow="notre police n° 1 · une-tasse-de-cafe.tngl.io/vacua · github.com/qjoly/vacua" fill>
+    <h1 slot="title">VACUA</h1>
+    <p slot="lead" class="lead">grille 5×9 : on efface des cellules, c'est le vide qui dessine la lettre.</p>
+    <deck-grid cols="3" gap="3">
+      <deck-figure src="../assets/vacua-chart_medium.png" alt="Alphabet Vacua A-Z" caption="alphabet A-Z (repo qjoly/vacua)" style="--deck-figure-max-height:42cqh"></deck-figure>
+      <deck-figure src="../assets/vacua-word_vacua.png" alt="Mot écrit en Vacua" caption="« vacua » en Vacua" style="--deck-figure-max-height:42cqh"></deck-figure>
+      <deck-figure src="../assets/vacua-og.png" alt="Visuel du site Vacua" caption="vacua, og:image du site" style="--deck-figure-max-height:42cqh"></deck-figure>
+    </deck-grid>
+    <deck-notes>[12:20–13:10] VACUA (une-tasse-de-cafe.tngl.io/vacua, repo github qjoly/vacua) : grille 5×9, on efface des cellules, c'est le vide qui dessine la lettre. Lignée directe du New Alphabet.</deck-notes>
+  </deck-feature>
+
+  <!-- 20 · VACUA VARIANTES -->
+  <deck-feature eyebrow="Vacua · 7 variantes, 1 seul moteur paramétrique" fill>
+    <h1 slot="title">UNE GRILLE,<br>SEPT VISAGES.</h1>
+    <p slot="lead">Ligature de rotation 90°, lisible dans les deux sens. Exports SVG, PNG, TTF, OpenSCAD.</p>
+    <deck-grid cols="3" gap="3">
+      <deck-cell plain><img src="../assets/vacua-ligature_A_C.png" alt="Ligature A C"></deck-cell>
+      <deck-cell plain><img src="../assets/vacua-ligature_E_T.png" alt="Ligature E T"></deck-cell>
+      <deck-cell plain><img src="../assets/vacua-ligature_O_X.png" alt="Ligature O X"></deck-cell>
+      <deck-cell plain><img src="../assets/vacua-ligature_V_B.png" alt="Ligature V B, lisible dans les deux sens (rotation 90°)"></deck-cell>
+      <deck-cell plain><img src="../assets/vacua-ultra_compact_specimen.png" alt="Specimen ultra compact"></deck-cell>
+      <deck-cell plain><img src="../assets/vacua-cafe_medium.png" alt="Variante café"></deck-cell>
+    </deck-grid>
+    <deck-notes>[13:10–14:00] VACUA : 7 variantes, un seul moteur paramétrique. Ligature de rotation 90°, lisible dans les deux sens. Exports SVG, PNG, TTF, OpenSCAD.</deck-notes>
+  </deck-feature>
+
+  <!-- 21 · ORBITALE -->
+  <deck-split cols="1-1" eyebrow="notre police n° 2 · une-tasse-de-cafe.tngl.io/Orbital/">
+    <h1 slot="title">ORBITALE</h1>
+    <p slot="lead">grille 5×5 <strong>enroulée autour d'un centre</strong> : les lignes deviennent des anneaux, les colonnes des secteurs. Ici, on <em>ajoute</em> de la matière.</p>
+    <deck-md slot="left">
+`280° d'ouverture · couture 80° · point ambre = le haut`
+    </deck-md>
+    <deck-figure slot="right" src="../assets/orbitale-og.png" alt="Visuel Orbitale : mots écrits en cercle" caption="Orbitale, og:image du site"></deck-figure>
+    <deck-notes>[14:00–14:50] ORBITALE (une-tasse-de-cafe.tngl.io/Orbital/) : grille 5×5 enroulée autour d'un centre, lignes = anneaux, colonnes = secteurs. On ajoute de la matière. 280° d'ouverture, couture 80°, point ambre = le haut.</deck-notes>
+  </deck-split>
+
+  <!-- 22 · LIRE ORBITALE -->
+  <deck-feature eyebrow="Orbitale · mode d'emploi">
+    <h1 slot="title">LIRE EN<br>CINQ ÉTAPES.</h1>
+    <deck-step-list>
+      <deck-step n="1">repérer le point ambre (le haut)</deck-step>
+      <deck-step n="2">lire en cercle, dans le sens horaire</deck-step>
+      <deck-step n="3">chaque anneau = une ligne de texte</deck-step>
+      <deck-step n="4">chaque secteur = un glyphe</deck-step>
+      <deck-step n="5">la couture (80°) referme le cercle</deck-step>
+    </deck-step-list>
+    <deck-notes>[14:50–15:30] ORBITALE : lire en 5 étapes. Les mots écrits en cercle se lisent dans le sens horaire depuis le marqueur.</deck-notes>
+  </deck-feature>
+
+  <!-- 23 · TEXTE VERS OBJET -->
+  <deck-feature eyebrow="du texte à l'objet" fill>
+    <h1 slot="title">DES MOTS<br>QU'ON PEUT TENIR.</h1>
+    <deck-grid cols="3" gap="3">
+      <deck-card><h3>3D</h3><p>Orbitale en impression 3D, laser ou CNC (glyphes de 35 mm minimum).</p></deck-card>
+      <deck-card><h3>STL</h3><p>Vacua vers OpenSCAD, export STL direct depuis le repo.</p></deck-card>
+      <deck-card><h3>TTF</h3><p>Vacua en TrueType installable (macOS : Figma, Pages, navigateur).</p></deck-card>
+    </deck-grid>
+    <deck-grid cols="2" gap="3" style="grid-auto-rows:minmax(0,22cqh)">
+      <deck-cell plain><img src="../assets/vacua-ultra_compact_chart.png" alt="Chart ultra compact Vacua"></deck-cell>
+      <deck-cell plain><img src="../assets/vacua-vacua_pairs.png" alt="Paires Vacua"></deck-cell>
+    </deck-grid>
+    <deck-notes>[15:30–16:10] Du texte à l'objet : Orbitale en 3D/laser/CNC (glyphes ≥ 35 mm), Vacua vers OpenSCAD/STL, et un export TrueType installable sur macOS (Figma, Pages, navigateur).</deck-notes>
+  </deck-feature>
+
+  <!-- 24 · MÉTHODE -->
+  <deck-feature eyebrow="méthode · User Manual p. 16">
+    <h1 slot="title">COMMENT ON FAIT.</h1>
+    <deck-step-list>
+      <deck-step n="1">une contrainte = un alphabet (grille, vide, anneau…)</deck-step>
+      <deck-step n="2">une règle de lecture en 5 étapes max</deck-step>
+      <deck-step n="3">un converter texte vers glyphes</deck-step>
+      <deck-step n="4">itérer sur la lisibilité : le test du papier tranche</deck-step>
+    </deck-step-list>
+    <deck-notes>[16:10–17:00] Méthode (p. 16) : une contrainte = un alphabet, règle de lecture en 5 étapes max, converter texte vers glyphes, itérer sur la lisibilité avec le test du papier.</deck-notes>
+  </deck-feature>
+
+  <!-- 25 · PIÈGES -->
+  <deck-feature eyebrow="pièges · ce qui casse la lisibilité">
+    <h1 slot="title">LES PIÈGES.</h1>
+    <deck-md>
+- À 5 colonnes, **C O Q** et **K X Z** se lisent mal : à retoucher.
+- **I T Y Z** retouchés à la main.
+- Rotation : base 9×9 + offset, jamais au hasard.
+- Accessibilité : vrai débat (p. 12). L'atype n'est pas pour tout le monde, tout le temps.
+    </deck-md>
+    <deck-notes>[17:00–17:40] Pièges : à 5 colonnes, C O Q et K X Z se lisent mal, I T Y Z retouchés à la main, rotation = base 9×9 + offset, accessibilité = vrai débat (p. 12).</deck-notes>
+  </deck-feature>
+
+  <!-- 26 · RESSOURCES -->
+  <deck-feature eyebrow="ressources">
+    <h1 slot="title">POUR ALLER<br>PLUS LOIN.</h1>
+    <deck-md>
+- [atypography.com](https://atypography.com) : le mouvement + User Manual 1.0 (PDF, 200+ p.)
+- [une-tasse-de-cafe.tngl.io/vacua](https://une-tasse-de-cafe.tngl.io/vacua) · [/Orbital/](https://une-tasse-de-cafe.tngl.io/Orbital/)
+- [github.com/qjoly/vacua](https://github.com/qjoly/vacua) : code, galerie, exports
+- Licences : Vacua et Orbitale en MIT. Polices Atype : usage perso gratuit, commercial sur demande (EULA p. 7)
+    </deck-md>
+    <deck-notes>[17:40–18:20] Ressources : atypography.com (mouvement + User Manual 1.0), une-tasse-de-cafe.tngl.io/vacua et /Orbital/, github.com/qjoly/vacua. Licences : Vacua et Orbitale en MIT, polices Atype sur demande (EULA p. 7).</deck-notes>
+  </deck-feature>
+
+  <!-- 27 · FIN -->
+  <deck-takeaway
+    style="--rik-surface-inverse:#f5efe3; --rik-text-inverse:#17150f; --rik-text-inverse--muted:#6e6858; --rik-text-inverse--faint:#8a8371; --rik-text-inverse--ghost:rgba(23,21,15,0.5); --rik-accent:#d81b7a; --rik-border-inverse:rgba(23,21,15,0.25);">
+    <deck-kicker style="color:#6e6858">Send Off · User Manual p. 186</deck-kicker>
+    <deck-punch size="mega">RÉAPPRENDRE<br>À LIRE.</deck-punch>
+    <p class="caption">Le soleil éblouit : ces techniques sont un chapeau. Pull, pas push. MERCI.</p>
+    <img src="../assets/logo-chat-kimi.svg" alt="Logo Chat Kimi" style="width:9rem; margin-top:2rem;">
+    <deck-notes>[18:20–20:00] Conclusion (Send Off p. 186) : le soleil éblouit, ces techniques sont un chapeau. Pull, pas push. « Réapprendre à lire. » Merci, questions.</deck-notes>
+  </deck-takeaway>
+
+</deck-root>
+
+</body>
+</html>
